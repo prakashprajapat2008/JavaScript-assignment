@@ -1728,10 +1728,7 @@ Output:
 
 ```js
 
-
-=>
-
-
+Ishita lives in Mumbai
 
 ```
 
@@ -1749,11 +1746,20 @@ Output:
 Output:
 
 ```js
+function showProduct({ name, price }) {
+    console.log(name);
+    console.log(price);
+}
 
+showProduct({
+    name: "Laptop",
+    price: 50000
+});
 
 =>
 
-
+Laptop
+50000
 
 ```
 
@@ -1762,11 +1768,23 @@ Output:
 Output:
 
 ```js
+function showEmployee({ name, department, salary }) {
+    console.log(name);
+    console.log(department);
+    console.log(salary);
+}
 
+showEmployee({
+    name: "Rahul",
+    department: "IT",
+    salary: 35000
+});
 
 =>
 
-
+Rahul
+IT
+35000
 
 ```
 
@@ -1775,11 +1793,23 @@ Output:
 Output:
 
 ```js
+function displayBook({ title, author, price }) {
+    console.log(title);
+    console.log(author);
+    console.log(price);
+}
 
+displayBook({
+    title: "JavaScript Basics",
+    author: "John",
+    price: 500
+});
 
 =>
 
-
+JavaScript Basics
+John
+500
 
 ```
 
@@ -1796,11 +1826,27 @@ Output:
 Output:
 
 ```js
+function calculateBill({ price, quantity, discount }) {
+    let total = price * quantity;
 
+    let finalBill = total - discount;
+
+    console.log("Total:", total);
+    console.log("Discount:", discount);
+    console.log("Final Bill:", finalBill);
+}
+
+calculateBill({
+    price: 500,
+    quantity: 3,
+    discount: 200
+});
 
 =>
 
-
+Total: 1500
+Discount: 200
+Final Bill: 1300
 
 ```
 
@@ -1813,10 +1859,31 @@ Output:
 Output:
 
 ```js
+function displayStudent({
+    name,
+    branch,
+    address: { city, state }
+}) {
+    console.log("Name:", name);
+    console.log("Branch:", branch);
+    console.log("City:", city);
+    console.log("State:", state);
+}
 
+displayStudent({
+    name: "Prakash",
+    branch: "CSE",
+    address: {
+        city: "Surat",
+        state: "Gujarat"
+    }
+});
 
 =>
 
-
+Name: Prakash
+Branch: CSE
+City: Surat
+State: Gujarat
 
 ```

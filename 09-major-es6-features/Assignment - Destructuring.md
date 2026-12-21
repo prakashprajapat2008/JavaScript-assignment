@@ -1428,11 +1428,27 @@ College Committee
 Output:
 
 ```js
+Nested object destructuring is used to extract properties from objects that are inside another object.
 
+We use it to access nested properties easily without writing the object name again and again.
+
+let student = {
+    name: "Rahul",
+    address: {
+        city: "Surat",
+        state: "Gujarat"
+    }
+};
+
+let { address: { city, state } } = student;
+
+console.log(city);
+console.log(state);
 
 =>
 
-
+Surat
+Gujarat
 
 ```
 
@@ -1456,10 +1472,8 @@ Output:
 
 ```js
 
-
-=>
-
-
+Surat
+Gujarat
 
 ```
 
@@ -1482,11 +1496,20 @@ Output:
 Output:
 
 ```js
+let company = {
+    name: "Tech Solutions",
+    location: {
+        city: "Pune",
+        country: "India"
+    }
+};
 
+let { location: { city } } = company;
+console.log(city);
 
 =>
 
-
+Pune
 
 ```
 

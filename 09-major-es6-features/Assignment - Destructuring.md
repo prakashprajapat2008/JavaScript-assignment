@@ -500,11 +500,20 @@ Not Assigned
 Output:
 
 ```js
+Variable swapping means exchanging the values of two variables.
 
+We can swap two variables using array destructuring without using a third variable.
+
+let a = 10;
+let b = 20;
+[a, b] = [b, a];
+console.log(a);
+console.log(b);
 
 =>
 
-
+20
+10
 
 ```
 
@@ -523,10 +532,8 @@ Output:
 
 ```js
 
-
-=>
-
-
+100
+50
 
 ```
 
@@ -543,11 +550,14 @@ Output:
 Output:
 
 ```js
-
+let a = 15;
+let b = 25;
+[a, b] = [b, a];
+console.log(a, b);
 
 =>
 
-
+25 15
 
 ```
 
@@ -556,11 +566,16 @@ Output:
 Output:
 
 ```js
-
+let firstName = "Prakash";
+let lastName = "Prajapat";
+[firstName, lastName] = [lastName, firstName];
+console.log(firstName);
+console.log(lastName);
 
 =>
 
-
+Prajapat
+Prakash
 
 ```
 
@@ -582,11 +597,19 @@ Output:
 Output:
 
 ```js
-
+let a = 10;
+let b = 20;
+let c = 30;
+[a, b, c] = [c, a, b];
+console.log(a);
+console.log(b);
+console.log(c);
 
 =>
 
-
+30
+10
+20
 
 ```
 
@@ -601,11 +624,19 @@ Output:
 Output:
 
 ```js
-
+let x = 5;
+let y = 10;
+let z = 15;
+[x, z] = [z, x];
+console.log(x);
+console.log(y);
+console.log(z);
 
 =>
 
-
+15
+10
+5
 
 ```
 
@@ -619,11 +650,19 @@ Output:
 Output:
 
 ```js
-
+let player1 = 50;
+let player2 = 70;
+let player3 = 90;
+[player1, player2, player3] = [player3, player1, player2];
+console.log("Player 1:-", player1);
+console.log("Player 2:-", player2);
+console.log("Player 3:-", player3);
 
 =>
 
-
+Player 1:- 90
+Player 2:- 50
+Player 3:- 70
 
 ```
 

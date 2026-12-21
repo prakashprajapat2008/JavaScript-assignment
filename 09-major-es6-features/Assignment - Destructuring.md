@@ -834,11 +834,15 @@ Mobile
 Output:
 
 ```js
+Object destructuring is a JavaScript feature used to extract properties from an object and store them in separate variables.
 
+// Array Destructuring
+let arr = ["Rahul", 20];
+let [name, age] = arr;
 
-=>
-
-
+// Object Destructuring
+let obj = { name: "Rahul", age: 20 };
+let { name: studentName, age } = obj;
 
 ```
 
@@ -861,10 +865,9 @@ Output:
 
 ```js
 
-
-=>
-
-
+Toyota
+Fortuner
+2024
 
 ```
 
@@ -884,11 +887,17 @@ Output:
 Output:
 
 ```js
-
+let employee = {
+    name: "Rohan",
+    salary: 35000,
+    department: "Sales"
+};
+let { name: employeeName, salary, department } = employee;
+console.log(employeeName, salary, department);
 
 =>
 
-
+Rohan 35000 Sales
 
 ```
 
@@ -897,11 +906,24 @@ Output:
 Output:
 
 ```js
-
+let mobile = {
+    brand: "Samsung",
+    model: "S24",
+    price: 75000,
+    color: "Black"
+};
+let { brand, model, price, color } = mobile;
+console.log(brand);
+console.log(model);
+console.log(price);
+console.log(color);
 
 =>
 
-
+Samsung
+S24
+75000
+Black
 
 ```
 
@@ -919,11 +941,21 @@ Output:
 Output:
 
 ```js
-
+let person = {
+    name: "Neha",
+    age: 22,
+    city: "Vadodara",
+    profession: "Designer",
+    country: "India"
+};
+let { name, city } = person;
+console.log(name);
+console.log(city);
 
 =>
 
-
+Neha
+Vadodara
 
 ```
 
@@ -941,11 +973,22 @@ Output:
 Output:
 
 ```js
-
+let course = {
+    courseName: "Full Stack Development",
+    duration: "6 Months",
+    fees: 30000,
+    mode: "Online"
+};
+let { mode, courseName, fees } = course;
+console.log(courseName);
+console.log(fees);
+console.log(mode);
 
 =>
 
-
+Full Stack Development
+30000
+Online
 
 ```
 
@@ -954,11 +997,19 @@ Output:
 Output:
 
 ```js
+let movie = {
+    name: "3 Idiots",
+    director: "Rajkumar Hirani",
+    rating: 8.4,
+    releaseYear: 2009
+};
 
+let { name, director, rating, releaseYear } = movie;
+console.log(name + " was directed by " + director + ". Its rating is " + rating + " and it was released in " + releaseYear + ".");
 
 =>
 
-
+3 Idiots was directed by Rajkumar Hirani. Its rating is 8.4 and it was released in 2009.
 
 ```
 

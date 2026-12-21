@@ -47,9 +47,16 @@ let scores = [45, 67, 89, 32, 90];
 let newScores = [0, ...scores, 100];
 console.log(newScores);
 
+
+let language = "JavaScript";
+let characters = [...language];
+console.log(characters);
+
 =>
 
 [0, 45, 67, 89, 32, 90, 100]
+
+["J", "a", "v", "a", "S", "c", "r", "i", "p", "t"]
 
 ```
 

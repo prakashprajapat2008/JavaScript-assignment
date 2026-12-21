@@ -249,10 +249,15 @@ Output:
 Output:
 
 ```js
-
+let languages = ["HTML", "CSS", "JavaScript", "React"];
+let [first, ...rest] = languages;
+console.log(first);
+console.log(rest);
 
 =>
 
+HTML
+["CSS", "JavaScript", "React"]
 
 ```
 
@@ -261,10 +266,17 @@ Output:
 Output:
 
 ```js
-
+let colors = ["Red", "Green", "Blue", "Yellow", "Purple"];
+let [first, second, ...rest] = colors;
+console.log(first);
+console.log(second);
+console.log(rest);
 
 =>
 
+Red
+Green
+["Blue", "Yellow", "Purple"]
 
 ```
 
@@ -291,10 +303,15 @@ Output:
 Output:
 
 ```js
-
+let student = {name: "Arjun",age: 19,branch: "CSE"};
+let { name, ...details } = student;
+console.log(name);
+console.log(details);
 
 =>
 
+Arjun
+{ age: 19, branch: "CSE" }
 
 ```
 
@@ -305,10 +322,17 @@ Output:
 Output:
 
 ```js
-
+let product = {id: 101,title: "Laptop",price: 45000,brand: "Dell",rating: 4.5};
+let { title, price, ...info } = product;
+console.log(title);
+console.log(price);
+console.log(info);
 
 =>
 
+Laptop
+45000
+{id: 101,brand: "Dell",rating: 4.5}
 
 ```
 
@@ -319,9 +343,28 @@ Output:
 Output:
 
 ```js
+let user = {name: "Krishna",age: 20,city: "Ahmedabad",skills: ["HTML", "CSS", "JS"],college: "CodingGita"};
 
+let { name, skills, ...profile } = user;
+console.log(name);
+console.log(skills);
+console.log(profile);
+
+
+function addSkills(...newSkills) {
+    return [...skills, ...newSkills];
+}
+let updatedSkills = addSkills("React", "Python", "Java");
+console.log(updatedSkills);
 
 =>
 
+Krishna
+
+["HTML", "CSS", "JS"]
+
+{age: 20,city: "Ahmedabad",college: "CodingGita"}
+
+["HTML", "CSS", "JS", "React", "Python", "Java"]
 
 ```

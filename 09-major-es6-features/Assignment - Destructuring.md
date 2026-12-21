@@ -369,11 +369,19 @@ Seventh Day: Sunday
 Output:
 
 ```js
+Default values are values assigned to variables when the corresponding array element is undefined or missing.
 
+They are used when an array element does not have a value.
+
+let user = ["Prakash"];
+let [name, age = 20] = user;
+console.log(name);
+console.log(age);
 
 =>
 
-
+Prakash
+20
 
 ```
 

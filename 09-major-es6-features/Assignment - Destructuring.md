@@ -1021,11 +1021,18 @@ console.log(name + " was directed by " + director + ". Its rating is " + rating 
 Output:
 
 ```js
+Variable renaming means extracting an object property and storing its value in a variable with a different name.
+We use it to avoid naming conflicts and give variables more meaningful names.
 
+let user = {
+    name: "Prakash"
+};
+let { name: userName } = user;
+console.log(userName);
 
 =>
 
-
+Prakash
 
 ```
 
@@ -1046,10 +1053,8 @@ Output:
 
 ```js
 
-
-=>
-
-
+Dhruv
+24
 
 ```
 
@@ -1069,11 +1074,18 @@ Output:
 Output:
 
 ```js
-
+let product = {
+    name: "Keyboard",
+    price: 1200
+};
+let { name: productName, price } = product;
+console.log(productName);
+console.log(price);
 
 =>
 
-
+Keyboard
+1200
 
 ```
 
@@ -1089,11 +1101,19 @@ Output:
 Output:
 
 ```js
-
+let customer = {
+    name: "Priya",
+    city: "Rajkot",
+    age: 25
+};
+let { name: customerName, city: customerCity } = customer;
+console.log(customerName);
+console.log(customerCity);
 
 =>
 
-
+Priya
+Rajkot
 
 ```
 
@@ -1102,11 +1122,27 @@ Output:
 Output:
 
 ```js
+let teacher = {
+    name: "Amit",
+    subject: "JavaScript",
+    experience: 5
+};
 
+let {
+    name: teacherName,
+    subject: subjectName,
+    experience: yearsOfExperience
+} = teacher;
+
+console.log(teacherName);
+console.log(subjectName);
+console.log(yearsOfExperience);
 
 =>
 
-
+Amit
+JavaScript
+5
 
 ```
 
@@ -1124,11 +1160,31 @@ Output:
 Output:
 
 ```js
+let laptop = {
+    brand: "Lenovo",
+    price: 65000,
+    processor: "Intel i7",
+    ram: "16GB"
+};
 
+let {
+    brand: laptopBrand,
+    price: laptopPrice,
+    processor: cpu,
+    ram: memory
+} = laptop;
+
+console.log(laptopBrand);
+console.log(laptopPrice);
+console.log(cpu);
+console.log(memory);
 
 =>
 
-
+Lenovo
+65000
+Intel i7
+16GB
 
 ```
 
@@ -1137,11 +1193,25 @@ Output:
 Output:
 
 ```js
+let student = {
+    name: "Prakash",
+    age: 18
+};
 
+let teacher = {
+    name: "Rahul",
+    subject: "Python"
+};
+
+let { name: studentName } = student;
+let { name: teacherName } = teacher;
+console.log(studentName);
+console.log(teacherName);
 
 =>
 
-
+Prakash
+Rahul
 
 ```
 

@@ -1527,11 +1527,22 @@ Pune
 Output:
 
 ```js
+let employee = {
+    name: "Ravi",
+    address: {
+        street: "MG Road",
+        city: "Ahmedabad"
+    }
+};
 
+let { address: { street, city } } = employee;
+console.log(street);
+console.log(city);
 
 =>
 
-
+MG Road
+Ahmedabad
 
 ```
 
@@ -1545,11 +1556,32 @@ Output:
 Output:
 
 ```js
+let school = {
+    schoolName: "ABC School",
 
+    principal: {
+        name: "Amit",
+        experience: 15
+    },
+
+    location: {
+        city: "Surat",
+        state: "Gujarat"
+    }
+};
+
+let {
+    principal: { name },
+    location: { city }
+} = school;
+
+console.log(name);
+console.log(city);
 
 =>
 
-
+Amit
+Surat
 
 ```
 
@@ -1572,11 +1604,45 @@ Output:
 Output:
 
 ```js
+let product = {
+    name: "Smart TV",
 
+    specifications: {
+        screen: "55 inches",
+        resolution: "4K",
+
+        connectivity: {
+            wifi: true,
+            bluetooth: true
+        }
+    }
+};
+
+let {
+    name,
+    specifications: {
+        screen,
+        resolution,
+        connectivity: {
+            wifi,
+            bluetooth
+        }
+    }
+} = product;
+
+console.log(name);
+console.log(screen);
+console.log(resolution);
+console.log(wifi);
+console.log(bluetooth);
 
 =>
 
-
+Smart TV
+55 inches
+4K
+true
+true
 
 ```
 
@@ -1588,11 +1654,45 @@ Output:
 Output:
 
 ```js
+let college = {
+    collegeName: "ABC College",
 
+    department: {
+        departmentName: "Computer Science",
+        hod: "Mr. Sharma"
+    },
+
+    contact: {
+        email: "abc@gmail.com",
+        phone: "9876543210"
+    }
+};
+
+let {
+    collegeName,
+    department: {
+        departmentName,
+        hod
+    },
+    contact: {
+        email,
+        phone
+    }
+} = college;
+
+console.log(collegeName);
+console.log(departmentName);
+console.log(hod);
+console.log(email);
+console.log(phone);
 
 =>
 
-
+ABC College
+Computer Science
+Mr. Sharma
+abc@gmail.com
+9876543210
 
 ```
 

@@ -6,7 +6,29 @@
 
 **Q1.** Create a `book` object containing `title`, `author`, `price`, and `pages`. Use modern JavaScript object literal syntax to make the object clean and readable.
 
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 **Q2.** Create a function `createEmployee()` that accepts `name`, `age`, `department`, and `salary` as parameters and returns an employee object. Avoid unnecessary repetition while creating the object.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
 
 **Q3.** Create a function `createProduct()` that accepts product details and returns an object containing:
 
@@ -16,11 +38,45 @@
 
 Use appropriate object literal features to make the function reusable.
 
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
+
 ## **2. Property Shorthand**
 
 **Q1.** Create three variables: `name`, `age`, and `city`. Create a `student` object using property shorthand.
 
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 **Q2.** Create a function `createMobile()` that accepts `brand`, `model`, and `price` as parameters and returns an object using property shorthand.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
 
 **Q3.** Create a function `createEmployee()` that accepts `name`, `age`, `salary`, and `department`.
 
@@ -32,14 +88,48 @@ Return an object containing all these properties along with:
 
 Use property shorthand wherever possible.
 
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
+
 ## **3. Method Shorthand**
 
 **Q1.** Create a `calculator` object with two properties, `a` and `b`. Add a method `add()` that prints their sum using method shorthand.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
 
 **Q2.** Create a `student` object with `name`, `age`, and `marks`. Add the following methods using method shorthand:
 
 - `showDetails()` – prints student details.
 - `checkResult()` – prints `"Pass"` if marks are greater than or equal to 40, otherwise prints `"Fail"`.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
 
 **Q3.** Create a `bankAccount` object with the following properties:
 
@@ -55,6 +145,18 @@ Add the following methods using method shorthand:
 - `transfer(amount, anotherAccount)` – transfers money to another account if sufficient balance is available.
 
 Use `this` to access and update object properties.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 
 ## **4. Computed Property Names**
 
@@ -72,6 +174,17 @@ Expected object:
 }
 ```
 
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
 **Q2.** Given the following variables:
 
 ```
@@ -85,6 +198,17 @@ Create a `studentMarks` object using computed property names to store the follow
 - Maths: 90
 - Science: 85
 - English: 92
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
 
 **Q3.** Create a function `createReport()` that accepts `studentName`, `year`, and `marks`.
 
@@ -120,11 +244,34 @@ Expected object:
 - Method shorthand for `showDetails()`.
 - Computed property name to store marks under the key `"Maths"`.
 
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
+
 **Q2.** Create a `product` object using:
 
 - Property shorthand for `name`, `price`, and `quantity`.
 - Method shorthand for `calculateTotal()` to calculate the total price.
 - Computed property name to store the available stock count under a dynamically provided warehouse or store location.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
 
 **Q3.** Create a function `createEmployee()` that accepts `name`, `age`, `department`, `salary`, and `joiningYear`.
 
@@ -137,11 +284,34 @@ Return an object containing:
 
 Use all three Enhanced Object Literal features together.
 
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
+
 ## **6. Practical Use Cases**
 
 **Q1. Returning Objects from Functions**
 
 Create a function `getStudent()` that declares `name`, `age`, and `branch` variables and returns an object containing these properties using property shorthand.
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```
 
 **Q2. Dynamic Form Fields**
 
@@ -163,6 +333,18 @@ Expected output:
 }
 ```
 
+Output:
+
+```js
+
+
+=>
+
+
+
+```
+
+
 **Q3. API Response Formatting**
 
 Create a function `sendResponse(statusCode, data, message)` that returns an object containing:
@@ -175,3 +357,14 @@ Create a function `sendResponse(statusCode, data, message)` that returns an obje
 
 Use property shorthand and computed property names.
 
+
+Output:
+
+```js
+
+
+=>
+
+
+
+```

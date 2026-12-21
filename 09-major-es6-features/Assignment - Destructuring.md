@@ -268,13 +268,7 @@ Fourth Subject: Computer
 Output:
 
 ```js
-let person = [
-    "Prakash",
-    20,
-    "Male",
-    "Nagaur",
-    "Developer"
-];
+let person = ["Prakash",20,"Male","Nagaur","Developer"];
 
 let [name, , , city, profession] = person;
 
@@ -299,13 +293,7 @@ Profession: Developer
 Output:
 
 ```js
-let details = [
-    "Laptop",
-    45000,
-    "Dell",
-    2,
-    "Electronics"
-];
+let details = ["Laptop",45000,"Dell",2,"Electronics"];
 
 let [productName, , brand, , category] = details;
 
@@ -326,15 +314,7 @@ Category: Electronics
 Output:
 
 ```js
-let days = [
-    "Monday",
-    "Tuesday",
-    "Wednesday",
-    "Thursday",
-    "Friday",
-    "Saturday",
-    "Sunday"
-];
+let days = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
 
 let [first, , third, , fifth, , seventh] = days;
 

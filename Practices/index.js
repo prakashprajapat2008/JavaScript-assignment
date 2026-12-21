@@ -2408,13 +2408,10 @@
 
 
 let pi = 3.14
-function greet(){
+ export function greet(){
     console.log("Prakash Dev")
 }
-function add(a,b){
-    console.log(a+b)
-}
-export {greet,add};
+export let n = 20;
 export default pi;
 
 

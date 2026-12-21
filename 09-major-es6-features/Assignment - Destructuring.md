@@ -153,10 +153,7 @@ let book = ["JavaScript", "John", 500, 2024];
 
 let [title, author, price, year] = book;
 
-console.log(
-    `Book name is ${title}, written by ${author}.
-Price is ${price} and publication year is ${year}.`
-);
+console.log(`Book name is ${title}, written by ${author}.Price is ${price} and publication year is ${year}.`);
 
 =>
 
@@ -252,13 +249,7 @@ Orange
 Output:
 
 ```js
-let subjects = [
-    "Maths",
-    "Science",
-    "English",
-    "Computer",
-    "Physics"
-];
+let subjects = ["Maths","Science","English","Computer","Physics"];
 
 let [first, , , fourth] = subjects;
 

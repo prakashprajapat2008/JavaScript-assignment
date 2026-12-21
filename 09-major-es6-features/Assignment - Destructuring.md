@@ -1223,11 +1223,13 @@ Rahul
 Output:
 
 ```js
+Default values are values assigned to variables when the corresponding object property is missing or its value is undefined.
 
+JavaScript uses the default value when the property is missing or undefined.
 
-=>
+syntax:-
 
-
+let { property = "Default Value" } = object;
 
 ```
 
@@ -1247,6 +1249,8 @@ Output:
 
 ```js
 
+Kunal
+25000
 
 =>
 
@@ -1270,11 +1274,18 @@ Output:
 Output:
 
 ```js
+let user = {
+    username: "admin"
+};
 
+let { username, role = "Admin" } = user;
+console.log(username);
+console.log(role);
 
 =>
 
-
+admin
+Admin
 
 ```
 
@@ -1283,11 +1294,21 @@ Output:
 Output:
 
 ```js
+let student = {
+    name: "Prakash",
+    branch: "CSE"
+};
 
+let { name, branch, semester = 3 } = student;
+console.log(name);
+console.log(branch);
+console.log(semester);
 
 =>
 
-
+Prakash
+CSE
+3
 
 ```
 
@@ -1305,11 +1326,26 @@ Output:
 Output:
 
 ```js
+let order = {
+    product: "Headphones",
+    quantity: 2
+};
 
+let {
+    product,
+    quantity,
+    deliveryStatus = "Pending"
+} = order;
+
+console.log(product);
+console.log(quantity);
+console.log(deliveryStatus);
 
 =>
 
-
+Headphones
+2
+Pending
 
 ```
 
@@ -1330,11 +1366,26 @@ Output:
 Output:
 
 ```js
+let user = {
+    name: "Aarav",
+    city: null
+};
 
+let {
+    name,
+    city = "Ahmedabad",
+    country = "India"
+} = user;
+
+console.log(name);
+console.log(city);
+console.log(country);
 
 =>
 
-
+Aarav
+null
+India
 
 ```
 
@@ -1343,11 +1394,29 @@ Output:
 Output:
 
 ```js
+let event = {
+    eventName: "Annual Function",
+    location: "Surat"
+};
 
+let {
+    eventName,
+    location,
+    date = "Not Announced",
+    organizer = "College Committee"
+} = event;
+
+console.log(eventName);
+console.log(location);
+console.log(date);
+console.log(organizer);
 
 =>
 
-
+Annual Function
+Surat
+Not Announced
+College Committee
 
 ```
 

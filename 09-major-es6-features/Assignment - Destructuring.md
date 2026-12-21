@@ -650,6 +650,7 @@ console.log(z);
 Output:
 
 ```js
+
 let player1 = 50;
 let player2 = 70;
 let player3 = 90;

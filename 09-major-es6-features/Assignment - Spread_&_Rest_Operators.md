@@ -147,10 +147,15 @@ console.log(user);
 Output:
 
 ```js
-
+function multiply(a, b, c) {
+    return a * b * c;
+}
+let numbers = [2, 4, 5];
+console.log(multiply(...numbers));
 
 =>
 
+40
 
 ```
 
@@ -159,10 +164,12 @@ Output:
 Output:
 
 ```js
-
+let numbers = [78, 92, 65, 88, 95];
+console.log(Math.max(...numbers));
 
 =>
 
+95
 
 ```
 
@@ -171,10 +178,25 @@ Output:
 Output:
 
 ```js
+function introduce(name, age, city) {
+    console.log("My name is " + name + ", I am " + age + " years old and I live in " + city);
+}
+let student = ["Prakash", 18, "Ahmedabad"];
+introduce(...student);
 
+let student = ["Prakash", 18, "Ahmedabad", "CSE"];
+introduce(...student);
+
+let student = ["Prakash", 18];
+introduce(...student);
 
 =>
 
+My name is Prakash, I am 18 years old and I live in Ahmedabad
+
+My name is Prakash, I am 18 years old and I live in Ahmedabad
+
+My name is Prakash, I am 18 years old and I live in undefined
 
 ```
 

@@ -675,11 +675,19 @@ Player 3:- 70
 Output:
 
 ```js
+The rest operator (...) is used to collect all remaining elements of an array into a new array.
 
+let numbers = [10, 20, 30, 40, 50];
+let [first, second, ...remaining] = numbers;
+console.log(first);
+console.log(second);
+console.log(remaining);
 
 =>
 
-
+10
+20
+[30, 40, 50]
 
 ```
 
@@ -698,10 +706,9 @@ Output:
 
 ```js
 
-
-=>
-
-
+5
+10
+[15, 20, 25]
 
 ```
 
@@ -718,11 +725,15 @@ Output:
 Output:
 
 ```js
-
+let subjects = ["Maths", "English", "Science", "Computer"];
+let [first, ...remaining] = subjects;
+console.log(first);
+console.log(remaining);
 
 =>
 
-
+Maths
+["English", "Science", "Computer"]
 
 ```
 
@@ -731,11 +742,17 @@ Output:
 Output:
 
 ```js
-
+let cities = ["Surat", "Ahmedabad", "Jaipur", "Delhi", "Mumbai", "Pune"];
+let [city1, city2, ...remaining] = cities;
+console.log(city1);
+console.log(city2);
+console.log(remaining);
 
 =>
 
-
+Surat
+Ahmedabad
+["Jaipur", "Delhi", "Mumbai", "Pune"]
 
 ```
 
@@ -748,11 +765,15 @@ Output:
 Output:
 
 ```js
-
+let marks = [85, 90, 78, 92, 88, 95];
+let [firstMark, ...remainingMarks] = marks;
+console.log(firstMark);
+console.log(remainingMarks);
 
 =>
 
-
+85
+[90, 78, 92, 88, 95]
 
 ```
 
@@ -761,11 +782,19 @@ Output:
 Output:
 
 ```js
-
+let students = ["Rahul","Amit","Prakash","Rohit","Vijay","Mohit","Karan","Raj"];
+let [first, second, third, ...remaining] = students;
+console.log(first);
+console.log(second);
+console.log(third);
+console.log(remaining);
 
 =>
 
-
+Rahul
+Amit
+Prakash
+["Rohit", "Vijay", "Mohit", "Karan", "Raj"]
 
 ```
 
@@ -783,11 +812,17 @@ Output:
 Output:
 
 ```js
-
+let products = ["Laptop", "Mobile", "Tablet", "Keyboard", "Mouse", "Monitor"];
+let [mainProduct, secondaryProduct, ...otherProducts] = products;
+console.log(mainProduct);
+console.log(secondaryProduct);
+console.log(otherProducts);
 
 =>
 
-
+Laptop
+Mobile
+["Tablet", "Keyboard", "Mouse", "Monitor"]
 
 ```
 

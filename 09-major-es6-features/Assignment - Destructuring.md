@@ -399,10 +399,8 @@ Output:
 
 ```js
 
-
-=>
-
-
+Amit
+IT
 
 ```
 
@@ -420,11 +418,15 @@ Output:
 Output:
 
 ```js
-
+let product = ["Mobile"];
+let [name, price = 15000] = product;
+console.log(name);
+console.log(price);
 
 =>
 
-
+Mobile
+15000
 
 ```
 
@@ -433,11 +435,17 @@ Output:
 Output:
 
 ```js
-
+let person = ["Prakash"];
+let [name, age = 20, city = "Surat"] = person;
+console.log(name);
+console.log(age);
+console.log(city);
 
 =>
 
-
+Prakash
+20
+Surat
 
 ```
 
@@ -453,11 +461,18 @@ Output:
 Output:
 
 ```js
-
-
+let laptop = ["HP", 55000];
+let [brand, price, ram = "8GB", storage = "512GB"] = laptop;
+console.log(brand);
+console.log(price);
+console.log(ram);
+console.log(storage);
 =>
 
-
+HP
+55000
+8GB
+512GB
 
 ```
 
@@ -476,10 +491,12 @@ Output:
 
 ```js
 
+JavaScript
+ES6
+null
 
-=>
-
-
+Default values work only when the value is undefined or the array element is missing. They do not work when the value is null.
+Is this conversation helpful so far?
 
 ```
 
@@ -488,11 +505,19 @@ Output:
 Output:
 
 ```js
+let student = ["Rahul", 85];
 
+let [name, marks, grade = "Not Assigned"] = student;
+
+console.log(name);
+console.log(marks);
+console.log(grade);
 
 =>
 
-
+Rahul
+85
+Not Assigned
 
 ```
 
